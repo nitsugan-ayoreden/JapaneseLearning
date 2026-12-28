@@ -24,6 +24,7 @@ This is work in progress and started as a project just for me so please be mindf
   - For Android, see Smouldering Durtles.
 - Anki
   - Mobile is AnkiWeb.
+- [JLPT Read](https://jlptread.com/kanji/topics) — Free illustrated JLPT vocabulary topics (25 collections including measure words and greetings), KanjiVG stroke-order charts (`/kanji`), and ad-free N5–N1 graded reading with furigana & audio.
   
 
 ## Quick Translation
